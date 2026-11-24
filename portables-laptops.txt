@@ -150,6 +150,22 @@ attempting to boot with these enabled caused a kernel panic.
 (Cardbus controller - O2Micro OZ711EZ1/MZ1, 1394 controller unknown)
 Contribution date: 12/1/2018 6:59:14
 
+Dell Latitude 5420
+Version: Haiku R1 Beta 6 (64-bit)
+Laptop (i.e. Pavilion, Inspiron, Satellite, etc.; larger screen, thicker, etc.)
+Rating: Almost Excellent (nearly everything works; e.g. the display, audio, ports, wifi works, but touchpad support is hit or miss and no webcam)
+Contributor: ArnestoTheCat
+Startup media: Built-in (internal) USB Flash Drive (external flash)
+Started with: UEFI
+Memory: 32GB
+CPU: Intel Core i5-1145G7
+GPU: Iris Xe Integrated Graphics
+Sound card: Tiger Lake Built In Audio (Not sure the exact model, so take this with a grain of salt)
+Networking cards: Wifi - Intel AX200 (Might be series, not sure if it is the exact model.)
+Additional notes:
+Touchpad may not work unless you move it around at startup, so workability is hit or miss.
+Contribution date: 11/24/2026
+
 Dell Inspiron 15-3565
 Rating: Good (nearly everything works; e.g. the display, audio, ports, peripherals work, but no Wifi)
 Version: Haiku Beta 1 RC or later
