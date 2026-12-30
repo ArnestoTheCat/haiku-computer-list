@@ -1,6 +1,6 @@
 # Haiku Computer List
 
-Notice : If you want to add hardware to this forked more up to date list which I am now maintaining, please submit it in the issues section of this repository. Do mind that I might not be the most available so I might not immediately update this list or respond. Thank you!
+Notice : If you want to add hardware to this forked more up to date list which I am now maintaining, please submit it in the discussion section of this repository. Do mind that I might not be the most available so I might not immediately update this list or respond. Thank you!
 
 Welcome. This is a semi maintained and forked list of computers compatible with the Haiku operating system, submitted by the Haiku community.
 
